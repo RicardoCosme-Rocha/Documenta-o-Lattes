@@ -2,7 +2,6 @@
 
 Trabalho de Documentação — Prof. João Pedro Santos Rodrigues
 
-**Aluno:** Ricardo
 **Curso:** Bacharelado em Sistemas de Informação — IFNMG Campus Januária
 
 ---
