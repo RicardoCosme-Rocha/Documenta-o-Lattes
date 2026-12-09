@@ -1,7 +1,9 @@
 # Documentação da Plataforma Lattes (Currículo Lattes)
 
 Trabalho de Documentação — Prof. João Pedro Santos Rodrigues
-**Equipe:** Clara Mirian, Isabella Lobo, Jean Mota, Robert Gonçalves e Ricardo Cosme.
+
+**Equipe:** Clara Mirian, Isabella Lobo, Jean Mota, Robert Gonçalves e Ricardo Cosme
+
 **Curso:** Bacharelado em Sistemas de Informação — IFNMG Campus Januária
 
 ---
